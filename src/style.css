@@ -1,0 +1,62 @@
+/* MODAL */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-window {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* DROPDOWN */
+.menu {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 5px;
+  width: 150px;
+  margin-top: 5px;
+}
+
+.menu-item {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background: #e5e5e5;
+}
+
+/* TABS */
+.tabs-list {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  padding: 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #007bff;
+  color: white;
+}
+
+.tab-panel {
+  padding: 15px;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
